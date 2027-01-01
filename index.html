@@ -84,8 +84,8 @@ h1 span{color:var(--accent)}
 .cta{background:var(--accent);color:#111;padding:22px 18px;display:grid;gap:10px;margin-bottom:22px}
 .cta h3{margin:0;font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(30px,8vw,44px);line-height:1}
 .cta a{justify-self:start;background:#111;color:var(--accent);font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;text-decoration:none;padding:12px 20px}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-block:6px 28px;font-size:14px;color:var(--muted)}
-.foot a{color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:4px 22px;padding-block:6px 28px;font-size:16px;color:var(--muted)}
+.foot a{color:var(--muted);padding-block:8px}
 .hint{font-size:14px;color:var(--muted);margin:-12px 0 22px}
 @media (max-width:560px){.hero{padding-block:14px 10px;gap:8px}h1{font-size:clamp(44px,12vw,60px)}.lead{font-size:15px;line-height:1.45}.bar{padding-block:2px 10px}.stats{font-size:18px;gap:14px;padding-bottom:8px}.board{gap:6px;grid-template-columns:repeat(4,minmax(0,1fr));max-width:calc((100svh - 90px) / 5 * 5 / 6 * 4 + 18px);margin-inline:auto}.card{aspect-ratio:5/6}.face svg{width:30%}.card .f{padding:6px 4px}.back svg{width:38%}}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card.miss .face{animation:none}}
@@ -93,7 +93,7 @@ h1 span{color:var(--accent)}
 <canvas id="snow" aria-hidden="true"></canvas>
 <canvas id="fw" aria-hidden="true"></canvas>
 <div class="in">
-  <div class="top"><a class="brand" href="https://t.me/BezUchebnika" target="_blank" rel="noopener">BezUchebnika</a><span class="lbl">Новогодний бонус</span></div>
+  <div class="top"><a class="brand" href="https://t.me/BezUchebnika" target="_blank" rel="noopener">BezUchebnika</a><span class="lbl">Бонус</span></div>
   <header class="hero">
     <h1>Найди <span>пару</span></h1>
     <p class="lead">Играли когда-нибудь в Memory? Открывайте по две карточки: одинаковые слова остаются открытыми, разные снова закроются. Найдите все 10 пар за наименьшее число ходов.</p>
@@ -117,7 +117,7 @@ h1 span{color:var(--accent)}
     <p>Короткая история о поездке с пропусками: за 4 минуты вы увидите, какие темы у вас уже работают, а какие пора подтянуть.</p>
     <a id="diag" href="https://bezuchebnika.github.io/express-diagnostika/?utm_source=memory-new-year" target="_blank" rel="noopener">Пройти диагностику</a>
   </section>
-  <div class="foot"><span>Бонус от BezUchebnika · английский с Артёмом</span><a href="https://t.me/BezUchebnika" target="_blank" rel="noopener">t.me/BezUchebnika</a></div>
+  <nav class="foot" aria-label="Наши каналы"><a href="https://t.me/BezUchebnika" target="_blank" rel="noopener">Telegram</a><a href="https://youtube.com/@bezuchebnika" target="_blank" rel="noopener">YouTube</a><a href="https://instagram.com/bezuchebnikaeng" target="_blank" rel="noopener">Instagram</a></nav>
 </div>
 
 <script>
